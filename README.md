@@ -5,6 +5,14 @@
 
 ---
 
+## 📸 تصاویر محیط ربات (Screenshots)
+
+![TabGar Control Panel](panel.jpg)
+
+![TabGar Smart Discovery](discovery.jpg)
+
+---
+
 ## ⚡ چرا تب‌گر (TabGar) از تبچی‌های قدیمی قوی‌تر است؟
 - ❌ بدون نیاز به `telegram-cli`، Redis و نصب‌های دردسرساز قدیمی
 - ✅ مدیریت هم‌زمان ده‌ها اکانت با **چرخشی دقیق (Round-Robin)**
